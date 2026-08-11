@@ -1,0 +1,43 @@
+# Composer dependencies
+/vendor/
+
+# Magento generated files
+/generated/*
+!/generated/.gitkeep
+
+# Magento runtime/cache files
+/var/cache/
+/var/page_cache/
+/var/view_preprocessed/
+/var/log/
+/var/report/
+/var/session/
+/var/tmp/
+
+# Generated static files
+/pub/static/*
+!/pub/static/.htaccess
+
+# Uploaded media - normally environment-specific
+/pub/media/*
+
+# Local Magento configuration / secrets
+/app/etc/env.php
+
+# Authentication credentials
+/auth.json
+
+# IDE / editor files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Magento var directory
+/var/*
+!/var/.htaccess
